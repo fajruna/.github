@@ -41,7 +41,7 @@ Core worship features — Quran, prayer times, duas, 99 Names, tasbih, and Qibla
 
 ## 🌍 Languages
 
-English · Bahasa Melayu · Bahasa Indonesia · 简体中文
+English · Bahasa Melayu · Bahasa Indonesia · العربية · اردو
 
 ## 📲 Get Fajruna
 
